@@ -1,0 +1,334 @@
+
+/* =========================================
+   DIGITLAB AI — DARK GLASS THEME
+   ========================================= */
+
+:root {
+    --dl-bg: #10091B;
+    --dl-sidebar: #170E25;
+    --dl-surface: rgba(38, 24, 55, 0.82);
+    --dl-text: #FFF9FF;
+    --dl-muted: #C9B9D5;
+    --dl-border: rgba(199, 137, 221, 0.35);
+    --dl-button: #D85C9C;
+    --dl-button-text: #FFFFFF;
+    --dl-active: #6D347E;
+    --dl-hover: #543065;
+    --dl-track: #493653;
+}
+
+/* ---------- PAGE BACKGROUND ---------- */
+
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"] {
+    background:
+        radial-gradient(
+            ellipse at 45% 0%,
+            rgba(156, 65, 172, 0.34),
+            transparent 48%
+        ),
+        radial-gradient(
+            ellipse at 100% 70%,
+            rgba(100, 40, 132, 0.30),
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            #21102F 0%,
+            #12091F 48%,
+            #0D0917 100%
+        ) !important;
+
+    color: var(--dl-text) !important;
+}
+
+/* ---------- CONTENT WIDTH ---------- */
+
+.block-container {
+    max-width: 1300px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* ---------- TYPOGRAPHY ---------- */
+
+.stApp h1,
+.stApp h2,
+.stApp h3 {
+    color: var(--dl-text) !important;
+    letter-spacing: -0.025em;
+}
+
+.stApp h1 {
+    font-size: 2.5rem;
+    font-weight: 750;
+}
+
+.stApp h3 {
+    font-size: 1.2rem;
+    font-weight: 650;
+}
+
+.stApp p,
+.stApp label {
+    color: var(--dl-text);
+}
+
+.stApp [data-testid="stCaptionContainer"] {
+    color: var(--dl-muted) !important;
+}
+
+/* ---------- GLASS CARDS ---------- */
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background: var(--dl-surface) !important;
+
+    border: 1px solid var(--dl-border) !important;
+
+    border-radius: 24px !important;
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.18),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
+
+    backdrop-filter: blur(18px);
+}
+
+/* ---------- SIDEBAR ---------- */
+
+section[data-testid="stSidebar"] {
+    background:
+        radial-gradient(
+            ellipse at 0% 100%,
+            rgba(179, 60, 145, 0.23),
+            transparent 55%
+        ),
+        linear-gradient(
+            180deg,
+            #271333,
+            #110B1D
+        ) !important;
+
+    border-right: 1px solid var(--dl-border);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 38px;
+}
+
+.brand-icon {
+    width: 48px;
+    height: 48px;
+
+    background: linear-gradient(
+        135deg,
+        #843D94,
+        #E96C9C
+    );
+
+    color: #FFFFFF;
+
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 14px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 28px;
+}
+
+.brand-name {
+    color: #FFFFFF;
+    font-size: 22px;
+    font-weight: 750;
+}
+
+.brand-name span {
+    color: #FF9B80;
+}
+
+.brand-subtitle {
+    color: #C8B6D2;
+    font-size: 9px;
+    letter-spacing: 1.2px;
+    margin-top: 5px;
+}
+
+.sidebar-section-label {
+    color: #C8B6D2;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 14px;
+}
+
+.appearance-label {
+    margin-top: 30px;
+}
+
+/* ---------- SIDEBAR NAVIGATION ---------- */
+
+section[data-testid="stSidebar"] .stButton > button {
+    width: 100%;
+    min-height: 48px;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+section[data-testid="stSidebar"]
+.stButton > button[kind="primary"] {
+    background: linear-gradient(
+        100deg,
+        #A34BA7,
+        #E65D99,
+        #FF9D68
+    ) !important;
+
+    border: none !important;
+    color: #FFFFFF !important;
+}
+
+section[data-testid="stSidebar"]
+.stButton > button[kind="secondary"] {
+    background: rgba(255,255,255,0.07) !important;
+    border: 1px solid rgba(255,255,255,0.05) !important;
+    color: #FFFFFF !important;
+}
+
+/* ---------- INFERENCE ENGINE ---------- */
+
+.engine-card {
+    background: rgba(94, 53, 105, 0.35);
+    border: 1px solid var(--dl-border);
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 35px;
+}
+
+.engine-title {
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.engine-status {
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 13px;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #7ED957;
+    box-shadow: 0 0 12px rgba(126,217,87,0.45);
+}
+
+.engine-detail {
+    color: #C8B6D2;
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+.sidebar-footer {
+    color: #C8B6D2;
+    font-size: 12px;
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid var(--dl-border);
+}
+
+/* ---------- MAIN ACTION BUTTON ---------- */
+
+.stMain .stButton > button[kind="primary"] {
+    background: linear-gradient(
+        100deg,
+        #A34BA7,
+        #E65D99,
+        #FF9D68
+    ) !important;
+
+    color: #FFFFFF !important;
+    border: none !important;
+    border-radius: 30px;
+    font-weight: 650;
+}
+
+/* ---------- METRIC CARDS ---------- */
+
+div[data-testid="stMetric"] {
+    background: rgba(100, 60, 115, 0.40) !important;
+    border: 1px solid var(--dl-border) !important;
+    border-radius: 16px;
+    padding: 18px;
+}
+
+div[data-testid="stMetric"] *,
+div[data-testid="stMetricValue"],
+div[data-testid="stMetricLabel"] {
+    color: #FFFFFF !important;
+}
+
+/* ---------- ALERTS ---------- */
+
+.stApp [data-testid="stAlert"] {
+    background: rgba(126, 75, 132, 0.45) !important;
+    border: 1px solid rgba(225, 142, 188, 0.4) !important;
+    border-radius: 14px !important;
+}
+
+.stApp [data-testid="stAlert"] * {
+    color: #FFFFFF !important;
+}
+
+/* ---------- RADIO BUTTONS ---------- */
+
+.stApp [data-testid="stRadio"] input[type="radio"] {
+    accent-color: #F18B9C !important;
+}
+
+/* ---------- IMAGES ---------- */
+
+div[data-testid="stImage"] img {
+    border-radius: 14px;
+}
+
+/* ---------- TABS ---------- */
+
+.stApp [data-testid="stTabs"] button {
+    color: #E9D9EF !important;
+}
+
+.stApp [data-testid="stTabs"]
+button[aria-selected="true"] {
+    color: #FF9D80 !important;
+}
+
+/* ---------- FILE UPLOADER ---------- */
+
+.stApp [data-testid="stFileUploader"] section {
+    background: rgba(255,255,255,0.04) !important;
+    border: 1px dashed var(--dl-border) !important;
+}
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 768px) {
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .stApp h1 {
+        font-size: 2rem;
+    }
+}
